@@ -1,4 +1,4 @@
-# Iosevkaetoile WebFont 34.9.0
+# Iosevkaetoile WebFont 34.9.1
 
 ## How to use
 
